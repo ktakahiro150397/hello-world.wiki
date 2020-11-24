@@ -1,3 +1,3 @@
 * [[home]]
- * [[new page]]
-  * [[page2]]
+  * [[new page]]
+    * [[page2]]
