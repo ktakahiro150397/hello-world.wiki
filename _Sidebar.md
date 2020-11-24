@@ -1,1 +1,3 @@
-this is sidebar 
+* [[home]]
+ * [[new page]]
+  * [[page2]]
